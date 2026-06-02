@@ -3,7 +3,7 @@ Open Record Integrity Protocol Specification
 
 -----
 
-This is a work in progress, come back later!
+Moved to https://codeberg.org/openrip/ see you there :)
 
 -----
 
